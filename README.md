@@ -66,3 +66,14 @@ See [Portuguese documentation](docs/README.pt-BR.md) and
 [roadmap](docs/ROADMAP.md). Contributions, reproducible bug reports and
 documentation improvements are welcome. Please never submit secrets or
 real production configuration.
+
+## Maintainer & community
+
+Created and maintained by **Anderson Martins Boatto**.
+
+- [LinkedIn](https://www.linkedin.com/in/andersonboatto/)
+- [Instagram](https://www.instagram.com/andersonboatto/)
+- [Boatto Code — Open Source (Discord)](https://discord.gg/AM5tEruF48) for community discussions and collaboration.
+- [GitHub issues](https://github.com/AndersonBoatto/kestrel-slots/issues) for reproducible bug reports and feature requests.
+
+Use `kestrel-slots --about` to find the maintainer's links from the CLI.
