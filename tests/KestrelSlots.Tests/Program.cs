@@ -59,7 +59,8 @@ try
     finally { Console.SetOut(originalOutput); }
     var about = aboutOutput.ToString();
     Check(aboutExitCode == 0 && about.Contains("https://www.linkedin.com/in/andersonboatto/") &&
-        about.Contains("https://www.instagram.com/andersonboatto/"), "About shows maintainer links");
+        about.Contains("https://www.instagram.com/andersonboatto/") &&
+        about.Contains("https://discord.gg/AM5tEruF48"), "About shows maintainer and community links");
     Console.WriteLine($"{passed} checks passed.");
     return 0;
 }

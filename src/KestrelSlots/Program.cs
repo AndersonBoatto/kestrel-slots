@@ -209,6 +209,7 @@ public static class Program
             Console.WriteLine("GitHub: https://github.com/AndersonBoatto/kestrel-slots");
             Console.WriteLine("LinkedIn: https://www.linkedin.com/in/andersonboatto/");
             Console.WriteLine("Instagram: https://www.instagram.com/andersonboatto/");
+            Console.WriteLine("Discord (Boatto Code): https://discord.gg/AM5tEruF48");
             return 0;
         }
         try
