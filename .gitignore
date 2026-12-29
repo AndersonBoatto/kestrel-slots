@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.lock
+*.tmp
+*.local.json
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.log
+TestResults/

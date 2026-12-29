@@ -1,0 +1,20 @@
+name: Build and test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build src/KestrelSlots/KestrelSlots.csproj -c Release
+      - run: dotnet run --project tests/KestrelSlots.Tests/KestrelSlots.Tests.csproj -c Release
+      - run: dotnet pack src/KestrelSlots/KestrelSlots.csproj -c Release --no-build

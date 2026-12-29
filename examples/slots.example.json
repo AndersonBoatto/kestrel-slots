@@ -1,0 +1,9 @@
+{
+  "bluePort": 6101,
+  "greenPort": 6102,
+  "proxyPort": 6100,
+  "healthPath": "/health",
+  "caddyExecutable": "caddy",
+  "caddyfile": "Caddyfile",
+  "upstreamFile": "upstream.caddy"
+}
