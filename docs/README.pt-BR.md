@@ -17,3 +17,13 @@ certificados ou configurações reais nas contribuições.
 
 A licença MIT proposta permite uso, modificação e distribuição, observados
 seus termos. Não existe componente pago.
+
+## Autor e comunidade
+
+Criado e mantido por **Anderson Martins Boatto**.
+
+- [LinkedIn](https://www.linkedin.com/in/andersonboatto/)
+- [Instagram](https://www.instagram.com/andersonboatto/)
+- [Issues no GitHub](https://github.com/AndersonBoatto/kestrel-slots/issues) para bugs reproduzíveis e sugestões.
+
+Use `kestrel-slots --about` para consultar os links do autor pela CLI.

@@ -48,6 +48,18 @@ try
     catch (InvalidOperationException) { Check(true, "Unknown fragment rejected"); }
     try { (c with { GreenPort = c.BluePort }).Validate(); throw new Exception("Duplicate port accepted"); }
     catch (InvalidOperationException) { Check(true, "Duplicate ports rejected"); }
+    var originalOutput = Console.Out;
+    using var aboutOutput = new StringWriter();
+    int aboutExitCode;
+    try
+    {
+        Console.SetOut(aboutOutput);
+        aboutExitCode = await KestrelSlots.Program.Main(["--about"]);
+    }
+    finally { Console.SetOut(originalOutput); }
+    var about = aboutOutput.ToString();
+    Check(aboutExitCode == 0 && about.Contains("https://www.linkedin.com/in/andersonboatto/") &&
+        about.Contains("https://www.instagram.com/andersonboatto/"), "About shows maintainer links");
     Console.WriteLine($"{passed} checks passed.");
     return 0;
 }

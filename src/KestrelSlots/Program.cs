@@ -200,7 +200,15 @@ public static class Program
     {
         if (args.Length == 0 || args[0] is "--help" or "-h")
         {
-            Console.WriteLine("kestrel-slots status <config.json>\nkestrel-slots promote <config.json> <blue|green> [--apply]");
+            Console.WriteLine("kestrel-slots status <config.json>\nkestrel-slots promote <config.json> <blue|green> [--apply]\nkestrel-slots --about");
+            return 0;
+        }
+        if (args.Length == 1 && args[0] is "--about" or "about")
+        {
+            Console.WriteLine("Kestrel Slots — maintained by Anderson Martins Boatto (MIT)");
+            Console.WriteLine("GitHub: https://github.com/AndersonBoatto/kestrel-slots");
+            Console.WriteLine("LinkedIn: https://www.linkedin.com/in/andersonboatto/");
+            Console.WriteLine("Instagram: https://www.instagram.com/andersonboatto/");
             return 0;
         }
         try
